@@ -1,0 +1,18 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: products
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/product_project?useSSL=false&serverTimezone=UTC
+    username: root
+    password: 2204
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    show-sql: true
+
+    hibernate:
+      ddl-auto: update
