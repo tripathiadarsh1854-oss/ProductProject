@@ -1,7 +1,12 @@
+import SurveyDashboard from './components/SurveyDashboard'
 
 const App = () => {
   return (
-    <div><h1> App </h1></div>
+    <div>
+      <h1> Product Dashboard </h1>
+      <hr />
+      <SurveyDashboard />
+    </div>
   )
 }
 
