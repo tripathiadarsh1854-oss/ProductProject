@@ -6,7 +6,7 @@ spring:
     name: products
 
   datasource:
-    url: jdbc:mysql://localhost:3306/product_project?useSSL=false&serverTimezone=UTC
+    url: jdbc:mysql://localhost:3306/product_project?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
     username: root
     password: 2204
     driver-class-name: com.mysql.cj.jdbc.Driver
